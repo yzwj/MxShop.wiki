@@ -1,6 +1,6 @@
 return JSON format:
 
-'''json
+```
 {
         "success":True or False,
         "args":
@@ -14,4 +14,4 @@ return JSON format:
             "others":others
         }
     }
-'''
+```
